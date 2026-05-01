@@ -1,0 +1,16 @@
+.gitignore
+
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# macOS system files
+.DS_Store
+
+# Log files
+logs/
+
+# Build directories
+build/
